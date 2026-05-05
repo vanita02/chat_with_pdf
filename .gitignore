@@ -1,0 +1,56 @@
+# ========================
+# Python
+# ========================
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ========================
+# ChromaDB runtime data
+# ========================
+backend/chroma_db/*/data_level0.bin
+backend/chroma_db/*/header.bin
+backend/chroma_db/*/length.bin
+backend/chroma_db/*/link_lists.bin
+backend/chroma_db/chroma.sqlite3
+
+# ========================
+# Node / Next.js
+# ========================
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.turbo/
+*.tsbuildinfo
+.next/
+
+# ========================
+# OS & Editor
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
